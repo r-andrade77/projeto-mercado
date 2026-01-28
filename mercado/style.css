@@ -1,0 +1,180 @@
+/* --- 1. Variáveis de Tema --- */
+:root {
+    --primary: #2e7d32;      /* Verde escuro oficial */
+    --primary-light: #4caf50; /* Verde claro para hover */
+    --accent: #e65100;       /* Laranja para preços */
+    --edit-blue: #1976d2;    /* Azul para botão editar */
+    --danger: #e53935;       /* Vermelho para exclusão */
+    --cancel: #757575;       /* Cinza para cancelar */
+    --bg: #f5f5f5;           /* Cinza muito claro para o fundo */
+    --white: #ffffff;
+    --text: #333333;
+    --shadow: 0 4px 6px rgba(0,0,0,0.1);
+    --radius: 8px;
+}
+
+/* --- 2. Reset e Estilos Globais --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que padding não aumente o tamanho dos elementos */
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- 3. Cabeçalho (Header) --- */
+.main-header {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 30px 0;
+    text-align: center;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.main-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.main-header p {
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* --- 4. Seção de Formulário (Cadastro/Edição) --- */
+.form-section {
+    background: var(--white);
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.form-section h2 {
+    margin-bottom: 20px;
+    color: var(--primary);
+    border-left: 5px solid var(--primary);
+    padding-left: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px; /* Espaço entre campos na mesma linha */
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: var(--radius);
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* Container de botões do formulário */
+.btn-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-save {
+    flex: 2;
+    padding: 14px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-save:hover {
+    background-color: #1b5e20;
+}
+
+.btn-cancel {
+    flex: 1;
+    padding: 14px;
+    background-color: var(--cancel);
+    color: white;
+    border: none;
+    border-radius: var(--radius);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- 5. Listagem de Produtos (Grid) --- */
+.divider {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 40px 0;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os cards pulem para a linha de baixo */
+    gap: 20px;
+    justify-content: center;
+}
+
+/* --- 6. Card do Produto --- */
+.card {
+    background: var(--white);
+    width: 230px;
+    border-radius: var(--radius);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: var(--text)
+}
